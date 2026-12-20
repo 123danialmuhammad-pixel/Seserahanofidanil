@@ -1,0 +1,1612 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Seserahan Pernikahan — Modern Luxury Editorial</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        // Konfigurasi palet warna Modern Luxury Wedding Editorial
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+                        serif: ['"Playfair Display"', 'serif'],
+                    },
+                    colors: {
+                        pearl: '#FDFBF7',
+                        champagne: {
+                            50: '#FAF6F0',
+                            100: '#EFE6DA',
+                            200: '#E3D3BE',
+                            400: '#D4B67B',
+                            500: '#C5A059',
+                            600: '#A9833D',
+                        },
+                        rosewood: {
+                            50: '#FAF2F4',
+                            100: '#F3E1E5',
+                            200: '#E4C2CA',
+                            400: '#C9838F',
+                            500: '#A45364',
+                            600: '#853B4C',
+                            700: '#6E2E3E',
+                            800: '#56212E',
+                            900: '#3F1721',
+                        },
+                        sage: {
+                            50: '#F2F6F3',
+                            100: '#E1EBE3',
+                            200: '#C3D7C8',
+                            500: '#6E8B74',
+                            600: '#57735D',
+                            700: '#445C49',
+                        },
+                        ink: '#2C2224',
+                    },
+                    boxShadow: {
+                        'editorial': '0 10px 35px -10px rgba(110, 46, 62, 0.08), 0 4px 12px -4px rgba(197, 160, 89, 0.06)',
+                        'editorial-hover': '0 18px 40px -12px rgba(110, 46, 62, 0.14), 0 6px 16px -6px rgba(197, 160, 89, 0.12)',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Gaya Dasar & Glassmorphism Lembut */
+        body {
+            background-color: #FDFBF7;
+            color: #2C2224;
+            -webkit-tap-highlight-color: transparent;
+            overflow-x: hidden;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid #EFE6DA;
+        }
+
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        /* Animasi Mikro */
+        @keyframes modalScaleFade {
+            from { opacity: 0; transform: scale(0.95) translateY(10px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+        .animate-modal {
+            animation: modalScaleFade 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        @keyframes cardEntrance {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-card {
+            animation: cardEntrance 0.3s ease-out forwards;
+        }
+
+        @keyframes toastSlideIn {
+            from { opacity: 0; transform: translateY(16px) scale(0.96); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+        .animate-toast {
+            animation: toastSlideIn 0.28s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        @keyframes statusPop {
+            0% { transform: scale(1); }
+            50% { transform: scale(0.93); }
+            100% { transform: scale(1); }
+        }
+        .status-btn:active {
+            animation: statusPop 0.18s ease-in-out;
+        }
+
+        /* Circular Progress Ring Transition */
+        .progress-ring-circle {
+            transition: stroke-dashoffset 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+            transform: rotate(-90deg);
+            transform-origin: 50% 50%;
+        }
+
+        /* Gaya Khusus Cetak / PDF Eksklusif */
+        @media print {
+            .no-print { display: none !important; }
+            body {
+                background-color: #FFFFFF !important;
+                color: #1F1F1F !important;
+                padding: 0 !important;
+            }
+            header {
+                background: #FFFFFF !important;
+                color: #2C2224 !important;
+                border-bottom: 2px solid #C5A059 !important;
+                padding: 16px 0 !important;
+            }
+            header h1, header p, header span {
+                color: #2C2224 !important;
+            }
+            .glass-card, .item-card {
+                box-shadow: none !important;
+                border: 1px solid #E5DDD0 !important;
+                background: #FFFFFF !important;
+                break-inside: avoid;
+                page-break-inside: avoid;
+            }
+            main {
+                margin-top: 16px !important;
+                padding: 0 !important;
+            }
+        }
+    </style>
+</head>
+<body class="font-sans antialiased min-h-screen relative pb-24 md:pb-16">
+
+    <!-- Pola Botanical / Floral Halus di Sudut Latar Belakang -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden no-print" aria-hidden="true">
+        <!-- Sudut Kanan Atas -->
+        <svg class="absolute -top-10 -right-10 w-80 h-80 text-champagne-500/10" viewBox="0 0 200 200" fill="none">
+            <path d="M160 20C140 60 110 80 70 95C105 90 135 100 165 130C150 95 160 60 185 35" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M120 40C105 55 100 75 110 90C125 75 130 55 120 40Z" fill="currentColor" fill-opacity="0.35"/>
+            <path d="M150 75C130 82 118 98 122 115C140 108 152 92 150 75Z" fill="currentColor" fill-opacity="0.25"/>
+            <circle cx="90" cy="65" r="3" fill="currentColor" fill-opacity="0.4"/>
+            <circle cx="140" cy="145" r="2.5" fill="currentColor" fill-opacity="0.3"/>
+        </svg>
+        <!-- Sudut Kiri Bawah -->
+        <svg class="absolute -bottom-12 -left-12 w-96 h-96 text-rosewood-400/10" viewBox="0 0 200 200" fill="none">
+            <path d="M25 180C55 145 85 125 130 115C90 118 60 105 35 75C45 115 35 150 10 170" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+            <path d="M75 165C92 152 100 132 90 118C72 130 65 150 75 165Z" fill="currentColor" fill-opacity="0.35"/>
+            <path d="M45 128C65 122 78 105 74 88C55 95 43 110 45 128Z" fill="currentColor" fill-opacity="0.25"/>
+            <circle cx="115" cy="140" r="3" fill="currentColor" fill-opacity="0.35"/>
+        </svg>
+    </div>
+
+    <!-- HERO HEADER PERNIKAHAN -->
+    <header class="relative z-10 bg-gradient-to-br from-rosewood-800 via-rosewood-700 to-rosewood-900 text-white pt-9 pb-24 px-4 sm:px-6 lg:px-8 overflow-hidden">
+        <!-- Cahaya lembut & ornamen editorial -->
+        <div class="absolute top-0 right-0 w-96 h-96 bg-champagne-500/15 rounded-full blur-3xl -mt-32 -mr-24 pointer-events-none"></div>
+        <div class="absolute bottom-0 left-0 w-80 h-80 bg-rosewood-400/15 rounded-full blur-3xl -mb-32 -ml-20 pointer-events-none"></div>
+
+        <div class="max-w-6xl mx-auto relative z-10">
+            <!-- Baris Atas: Label Editorial & Indikator Penyimpanan -->
+            <div class="flex flex-wrap items-center justify-between gap-3 mb-5">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-champagne-400/30 text-xs font-medium tracking-wide text-champagne-100">
+                    <span class="text-champagne-400">✦</span>
+                    <span class="uppercase tracking-widest text-[10px]">Wedding Seserahan Planner</span>
+                </div>
+
+                <!-- Indikator Status Penyimpanan -->
+                <div id="syncStatusBadge" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-black/20 backdrop-blur-md border border-white/15 text-xs font-medium text-champagne-50">
+                    <span id="syncStatusDot" class="w-2 h-2 rounded-full bg-champagne-400"></span>
+                    <span id="syncStatusText">Tersimpan Lokal</span>
+                </div>
+            </div>
+
+            <!-- Baris Utama: Nama Pasangan, Tanggal/Countdown & Tombol Aksi Cepat -->
+            <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+                <div class="space-y-2.5">
+                    <button type="button" onclick="openSettingsModal('title')" class="group text-left inline-flex items-center gap-2.5 focus:outline-none" title="Klik untuk edit judul">
+                        <h1 id="coupleNamesDisplay" class="font-serif text-3xl sm:text-4xl lg:text-5xl font-semibold tracking-tight text-white leading-tight group-hover:text-champagne-100 transition-colors">
+                            Daftar Seserahan Pernikahan Kami
+                        </h1>
+                        <span class="no-print inline-flex items-center justify-center w-8 h-8 rounded-full bg-white/10 group-hover:bg-champagne-500/80 text-champagne-200 group-hover:text-white border border-white/15 transition-all shrink-0">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"/></svg>
+                        </span>
+                    </button>
+                    <div id="weddingDateContainer" class="flex flex-wrap items-center gap-2.5 text-sm text-rosewood-100">
+                        <button type="button" onclick="openSettingsModal('date')" class="group inline-flex items-center gap-1.5 px-2.5 py-1 -ml-2.5 rounded-lg hover:bg-white/10 transition-colors focus:outline-none" title="Klik untuk atur tanggal acara">
+                            <svg class="w-4 h-4 text-champagne-400" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                            <span id="weddingDateText" class="group-hover:text-white transition-colors">Klik untuk atur tanggal acara</span>
+                            <svg class="no-print w-3.5 h-3.5 text-champagne-300/80 group-hover:text-white transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.232 5.232l3.536 3.536m-2.036-5.036a2.5 2.5 0 113.536 3.536L6.5 21.036H3v-3.572L16.732 3.732z"/></svg>
+                        </button>
+                        <span id="countdownBadge" class="hidden px-2.5 py-0.5 rounded-full bg-champagne-500/25 border border-champagne-400/40 text-champagne-100 text-xs font-semibold tracking-wide">
+                            <!-- Diisi countdown otomatis -->
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Tombol Aksi Cepat -->
+                <div class="no-print flex flex-wrap items-center gap-2.5">
+                    <button onclick="openItemModal()" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-champagne-500 hover:bg-champagne-600 text-white text-sm font-semibold shadow-lg shadow-black/20 transition-all active:scale-95">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 4v16m8-8H4"/></svg>
+                        <span>Tambah Barang</span>
+                    </button>
+                    <button onclick="copyToWhatsApp()" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 backdrop-blur-md text-white text-sm font-medium border border-white/20 transition-all active:scale-95">
+                        <svg class="w-4 h-4 text-champagne-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"/></svg>
+                        <span>Salin List WA</span>
+                    </button>
+                    <button onclick="window.print()" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 backdrop-blur-md text-white text-sm font-medium border border-white/20 transition-all active:scale-95" title="Cetak Checklist">
+                        <svg class="w-4 h-4 text-champagne-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M17 17h2a2 2 0 002-2v-4a2 2 0 00-2-2H5a2 2 0 00-2 2v4a2 2 0 002 2h2m2 4h6a2 2 0 002-2v-4a2 2 0 00-2-2H9a2 2 0 00-2 2v4a2 2 0 002 2zm8-12V5a2 2 0 00-2-2H9a2 2 0 00-2 2v4h10z"/></svg>
+                        <span class="hidden sm:inline">Cetak</span>
+                    </button>
+                    <button onclick="openSettingsModal()" class="inline-flex items-center gap-2 px-3.5 py-2.5 rounded-xl bg-white/10 hover:bg-white/20 backdrop-blur-md text-white text-sm font-medium border border-white/20 transition-all active:scale-95">
+                        <svg class="w-4 h-4 text-champagne-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+                        <span>Pengaturan & Sheets</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- KONTEN UTAMA -->
+    <main class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 -mt-14 relative z-20 space-y-6">
+
+        <!-- 1. DASHBOARD RINGKASAN VISUAL (3 KARTU CANTIK) -->
+        <section class="grid grid-cols-1 lg:grid-cols-3 gap-5">
+            <!-- Kartu 1: Progres dengan Circular Progress Ring SVG -->
+            <div class="glass-card rounded-2xl p-5 shadow-editorial hover:shadow-editorial-hover transition-all duration-300 flex items-center gap-5">
+                <div class="relative w-24 h-24 shrink-0 flex items-center justify-center">
+                    <svg class="w-24 h-24" viewBox="0 0 100 100">
+                        <circle cx="50" cy="50" r="42" stroke="#EFE6DA" stroke-width="8" fill="none" />
+                        <circle id="progressRingCircle" class="progress-ring-circle" cx="50" cy="50" r="42" stroke="url(#editorialGrad)" stroke-width="8" stroke-linecap="round" fill="none" stroke-dasharray="263.89" stroke-dashoffset="263.89" />
+                        <defs>
+                            <linearGradient id="editorialGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#6E2E3E" />
+                                <stop offset="100%" stop-color="#C5A059" />
+                            </linearGradient>
+                        </defs>
+                    </svg>
+                    <div class="absolute inset-0 flex flex-col items-center justify-center">
+                        <span id="progressPercent" class="font-serif text-2xl font-bold text-rosewood-700 leading-none">0%</span>
+                        <span class="text-[10px] font-medium text-gray-400 uppercase tracking-wider mt-0.5">Siap</span>
+                    </div>
+                </div>
+                <div class="flex-1 min-w-0">
+                    <p class="text-[11px] font-semibold uppercase tracking-widest text-champagne-600 mb-1">Progres Persiapan</p>
+                    <div class="space-y-1.5 text-xs">
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-500 flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-stone-400"></span>Belum Dibeli</span>
+                            <span id="statPending" class="font-semibold text-ink">0</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-500 flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-champagne-500"></span>Sudah Dibeli</span>
+                            <span id="statBought" class="font-semibold text-champagne-600">0</span>
+                        </div>
+                        <div class="flex items-center justify-between">
+                            <span class="text-gray-500 flex items-center gap-1.5"><span class="w-2 h-2 rounded-full bg-sage-500"></span>Masuk Kotak</span>
+                            <span id="statPacked" class="font-semibold text-sage-600">0</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kartu 2: Anggaran (Estimasi vs Aktual + Progress Bar + Selisih) -->
+            <div class="glass-card rounded-2xl p-5 shadow-editorial hover:shadow-editorial-hover transition-all duration-300 flex flex-col justify-between">
+                <div class="flex items-start justify-between gap-2">
+                    <div>
+                        <p class="text-[11px] font-semibold uppercase tracking-widest text-champagne-600">Anggaran Seserahan</p>
+                        <div id="totalSpent" class="font-serif text-2xl sm:text-3xl font-bold text-ink mt-1 truncate">Rp 0</div>
+                        <p class="text-xs text-gray-500 mt-0.5">Aktual dari estimasi <span id="totalEstimated" class="font-semibold text-rosewood-700">Rp 0</span></p>
+                    </div>
+                    <div class="w-10 h-10 rounded-xl bg-champagne-50 border border-champagne-100 text-champagne-600 flex items-center justify-center shrink-0">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                    </div>
+                </div>
+                <div class="mt-4 space-y-1.5">
+                    <div class="w-full h-2 rounded-full bg-champagne-100 overflow-hidden">
+                        <div id="budgetProgressBar" class="h-full rounded-full bg-gradient-to-r from-champagne-500 to-rosewood-600 transition-all duration-500" style="width: 0%"></div>
+                    </div>
+                    <div class="flex items-center justify-between text-xs">
+                        <span id="budgetDiffText" class="font-medium text-sage-600">Hemat Rp 0</span>
+                        <span id="budgetPercentText" class="text-gray-400 font-medium">0%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kartu 3: Ringkasan Kategori & Kotak -->
+            <div class="glass-card rounded-2xl p-5 shadow-editorial hover:shadow-editorial-hover transition-all duration-300 flex flex-col justify-between">
+                <div class="flex items-start justify-between gap-2">
+                    <div>
+                        <p class="text-[11px] font-semibold uppercase tracking-widest text-champagne-600">Ringkasan Kategori & Kotak</p>
+                        <div class="flex items-baseline gap-2 mt-1">
+                            <span id="totalItemsCount" class="font-serif text-3xl font-bold text-rosewood-700">0</span>
+                            <span class="text-xs text-gray-500">Total Barang</span>
+                        </div>
+                    </div>
+                    <div class="w-10 h-10 rounded-xl bg-rosewood-50 border border-rosewood-100 text-rosewood-700 flex items-center justify-center shrink-0">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+                    </div>
+                </div>
+                <div class="grid grid-cols-2 gap-3 mt-4 pt-3 border-t border-champagne-100">
+                    <div class="bg-sage-50/80 rounded-xl px-3 py-2 border border-sage-100">
+                        <div class="text-[11px] text-sage-700 font-medium">Masuk Kotak</div>
+                        <div class="font-serif text-lg font-bold text-sage-700"><span id="summaryPackedCount">0</span> <span class="font-sans text-[11px] font-normal text-sage-600">item</span></div>
+                    </div>
+                    <div class="bg-champagne-50/80 rounded-xl px-3 py-2 border border-champagne-100">
+                        <div class="text-[11px] text-champagne-600 font-medium">Kategori Terisi</div>
+                        <div class="font-serif text-lg font-bold text-ink"><span id="filledCategoriesCount">0</span> <span class="font-sans text-[11px] font-normal text-gray-500">/ 8</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. BILAH PENCARIAN, FILTER STATUS & 8 KATEGORI PILL -->
+        <section class="no-print glass-card rounded-2xl p-4 sm:p-5 shadow-editorial space-y-4">
+            <div class="flex flex-col md:flex-row gap-3">
+                <!-- Kotak Pencarian Real-time -->
+                <div class="relative flex-1">
+                    <svg class="w-4 h-4 text-gray-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                    <input type="text" id="searchInput" oninput="renderItems()" placeholder="Cari nama barang, merek, no. kotak, atau catatan..." class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-pearl border border-champagne-100 focus:border-rosewood-400 focus:ring-2 focus:ring-rosewood-400/20 outline-none text-sm transition-all">
+                </div>
+
+                <!-- Filter Status Cepat -->
+                <div class="flex items-center gap-1.5 overflow-x-auto hide-scrollbar pb-0.5 md:pb-0" id="statusFilterGroup">
+                    <button onclick="setStatusFilter('all')" data-status="all" class="status-pill px-3.5 py-2 rounded-xl text-xs font-semibold whitespace-nowrap transition-all">Semua</button>
+                    <button onclick="setStatusFilter('pending')" data-status="pending" class="status-pill px-3.5 py-2 rounded-xl text-xs font-semibold whitespace-nowrap transition-all">Belum Dibeli</button>
+                    <button onclick="setStatusFilter('bought')" data-status="bought" class="status-pill px-3.5 py-2 rounded-xl text-xs font-semibold whitespace-nowrap transition-all">Sudah Dibeli</button>
+                    <button onclick="setStatusFilter('packed')" data-status="packed" class="status-pill px-3.5 py-2 rounded-xl text-xs font-semibold whitespace-nowrap transition-all">Masuk Kotak</button>
+                </div>
+            </div>
+
+            <!-- 8 Kategori Wajib (Filter Pill Horizontal) -->
+            <div id="categoryFilterContainer" class="flex items-center gap-2 overflow-x-auto hide-scrollbar pt-1 border-t border-champagne-100/70">
+                <!-- Diisi dinamis oleh JS -->
+            </div>
+        </section>
+
+        <!-- 3. GRID KARTU ITEM SESERAHAN (TERKELOMPOK PER KATEGORI DI TAB "SEMUA") -->
+        <section id="itemsGrid" class="space-y-6">
+            <!-- Diisi dinamis oleh JS -->
+        </section>
+
+        <!-- Tampilan Kosong (Empty State) -->
+        <section id="emptyState" class="hidden glass-card rounded-2xl p-12 text-center shadow-editorial">
+            <div class="w-16 h-16 rounded-full bg-rosewood-50 border border-rosewood-100 text-rosewood-600 flex items-center justify-center mx-auto mb-4">
+                <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+            </div>
+            <h3 class="font-serif text-2xl font-semibold text-ink mb-1.5">Belum ada barang yang sesuai</h3>
+            <p class="text-sm text-gray-500 max-w-md mx-auto mb-6">Ubah kata kunci pencarian atau filter kategori, atau tambahkan daftar seserahan baru Anda sekarang.</p>
+            <button onclick="openItemModal()" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-rosewood-700 hover:bg-rosewood-800 text-white text-sm font-semibold shadow-md transition-all active:scale-95">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.2" d="M12 4v16m8-8H4"/></svg>
+                <span>Tambah Barang Baru</span>
+            </button>
+        </section>
+
+    </main>
+
+    <!-- Tombol Melayang (Mobile FAB) -->
+    <button onclick="openItemModal()" class="no-print md:hidden fixed bottom-6 right-5 z-30 w-14 h-14 rounded-full bg-rosewood-700 hover:bg-rosewood-800 text-white shadow-xl shadow-rosewood-900/30 flex items-center justify-center transition-transform active:scale-90 border border-champagne-400/40" aria-label="Tambah Barang">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 4v16m8-8H4"/></svg>
+    </button>
+
+    <!-- MODAL: TAMBAH / EDIT BARANG -->
+    <div id="itemModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ink/50 backdrop-blur-sm">
+        <div class="bg-white rounded-2xl w-full max-w-lg shadow-2xl border border-champagne-100 overflow-hidden animate-modal max-h-[92vh] flex flex-col">
+            <div class="px-6 py-4 bg-pearl border-b border-champagne-100 flex items-center justify-between">
+                <h2 id="itemModalTitle" class="font-serif text-xl font-semibold text-rosewood-800">Tambah Barang Seserahan</h2>
+                <button onclick="closeItemModal()" class="p-2 rounded-xl text-gray-400 hover:text-ink hover:bg-champagne-50 transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+
+            <form id="itemForm" onsubmit="saveItem(event)" class="p-6 space-y-4 overflow-y-auto">
+                <input type="hidden" id="itemId">
+
+                <div>
+                    <label for="itemName" class="block text-xs font-semibold uppercase tracking-wider text-gray-600 mb-1.5">Nama Barang *</label>
+                    <input type="text" id="itemName" required placeholder="Contoh: Mukena Sutra Armani Premium" class="w-full px-4 py-2.5 rounded-xl bg-pearl border border-champagne-200 focus:border-rosewood-500 focus:ring-2 focus:ring-rosewood-500/15 outline-none text-sm">
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label for="itemCategory" class="block text-xs font-semibold uppercase tracking-wider text-gray-600 mb-1.5">Kategori *</label>
+                        <select id="itemCategory" required class="w-full px-3.5 py-2.5 rounded-xl bg-pearl border border-champagne-200 focus:border-rosewood-500 outline-none text-sm">
+                            <!-- Diisi dari 8 kategori wajib -->
+                        </select>
+                    </div>
+                    <div>
+                        <label for="itemStatus" class="block text-xs font-semibold uppercase tracking-wider text-gray-600 mb-1.5">Status</label>
+                        <select id="itemStatus" class="w-full px-3.5 py-2.5 rounded-xl bg-pearl border border-champagne-200 focus:border-rosewood-500 outline-none text-sm">
+                            <option value="pending">Belum Dibeli</option>
+                            <option value="bought">Sudah Dibeli</option>
+                            <option value="packed">Masuk Kotak</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div>
+                    <label for="itemBox" class="block text-xs font-semibold uppercase tracking-wider text-gray-600 mb-1.5">Nomor / Label Kotak (Opsional)</label>
+                    <input type="text" id="itemBox" placeholder="Contoh: Kotak 1, Box Akrilik A, dll." class="w-full px-4 py-2.5 rounded-xl bg-pearl border border-champagne-200 focus:border-rosewood-500 outline-none text-sm">
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label for="itemEstimated" class="block text-xs font-semibold uppercase tracking-wider text-gray-600 mb-1.5">Estimasi Harga (Rp)</label>
+                        <input type="number" id="itemEstimated" min="0" step="1000" placeholder="0" class="w-full px-4 py-2.5 rounded-xl bg-pearl border border-champagne-200 focus:border-rosewood-500 outline-none text-sm">
+                    </div>
+                    <div>
+                        <label for="itemActual" class="block text-xs font-semibold uppercase tracking-wider text-gray-600 mb-1.5">Harga Beli Aktual (Rp)</label>
+                        <input type="number" id="itemActual" min="0" step="1000" placeholder="Isi jika sudah dibeli" class="w-full px-4 py-2.5 rounded-xl bg-pearl border border-champagne-200 focus:border-rosewood-500 outline-none text-sm">
+                    </div>
+                </div>
+
+                <div>
+                    <label for="itemShopeeLink" class="block text-xs font-semibold uppercase tracking-wider text-gray-600 mb-1.5">Link Produk Shopee (Opsional)</label>
+                    <input type="text" id="itemShopeeLink" placeholder="https://shopee.co.id/... atau https://shope.ee/..." class="w-full px-4 py-2.5 rounded-xl bg-pearl border border-champagne-200 focus:border-[#EE4D2D] focus:ring-2 focus:ring-[#EE4D2D]/15 outline-none text-sm">
+                </div>
+
+                <div>
+                    <label for="itemNotes" class="block text-xs font-semibold uppercase tracking-wider text-gray-600 mb-1.5">Catatan / Merek / No. Kotak</label>
+                    <textarea id="itemNotes" rows="2" placeholder="Contoh: Kotak #1, warna broken white, ukuran 38..." class="w-full px-4 py-2.5 rounded-xl bg-pearl border border-champagne-200 focus:border-rosewood-500 outline-none text-sm resize-none"></textarea>
+                </div>
+
+                <div class="pt-3 flex items-center justify-end gap-3 border-t border-champagne-100">
+                    <button type="button" onclick="closeItemModal()" class="px-5 py-2.5 rounded-xl text-sm font-medium text-gray-600 hover:bg-champagne-50 transition-colors">Batal</button>
+                    <button type="submit" class="px-6 py-2.5 rounded-xl bg-rosewood-700 hover:bg-rosewood-800 text-white text-sm font-semibold shadow-md transition-all active:scale-95">Simpan Barang</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL: PENGATURAN & GOOGLE SHEETS -->
+    <div id="settingsModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ink/50 backdrop-blur-sm">
+        <div class="bg-white rounded-2xl w-full max-w-lg shadow-2xl border border-champagne-100 overflow-hidden animate-modal max-h-[92vh] flex flex-col">
+            <div class="px-6 py-4 bg-pearl border-b border-champagne-100 flex items-center justify-between">
+                <h2 class="font-serif text-xl font-semibold text-rosewood-800">Pengaturan & Google Sheets</h2>
+                <button onclick="closeSettingsModal()" class="p-2 rounded-xl text-gray-400 hover:text-ink hover:bg-champagne-50 transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+                </button>
+            </div>
+
+            <form onsubmit="saveSettings(event)" class="p-6 space-y-5 overflow-y-auto">
+                <!-- a. Pengaturan Pasangan -->
+                <div class="space-y-3">
+                    <h3 class="text-xs font-bold uppercase tracking-widest text-rosewood-700 flex items-center gap-1.5">
+                        <span>💍</span> Pengaturan Pasangan
+                    </h3>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                        <div>
+                            <label for="coupleNamesInput" class="block text-xs font-semibold text-gray-600 mb-1">Judul / Nama Pasangan</label>
+                            <input type="text" id="coupleNamesInput" required placeholder="Daftar Seserahan Pernikahan Kami" class="w-full px-3.5 py-2.5 rounded-xl bg-pearl border border-champagne-200 focus:border-rosewood-500 outline-none text-sm">
+                        </div>
+                        <div>
+                            <label for="weddingDateInput" class="block text-xs font-semibold text-gray-600 mb-1">Tanggal Pernikahan</label>
+                            <input type="date" id="weddingDateInput" class="w-full px-3.5 py-2.5 rounded-xl bg-pearl border border-champagne-200 focus:border-rosewood-500 outline-none text-sm">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- b. Koneksi Google Sheets -->
+                <div class="pt-4 border-t border-champagne-100 space-y-3">
+                    <div class="flex items-center justify-between">
+                        <h3 class="text-xs font-bold uppercase tracking-widest text-sage-700 flex items-center gap-1.5">
+                            <span>📊</span> Koneksi Google Sheets
+                        </h3>
+                        <span id="sheetsConnIndicator" class="text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-stone-100 text-stone-500">Belum Terhubung</span>
+                    </div>
+
+                    <div>
+                        <label for="sheetsUrlInput" class="block text-xs font-semibold text-gray-600 mb-1">URL Web App Google Apps Script</label>
+                        <input type="url" id="sheetsUrlInput" placeholder="https://script.google.com/macros/s/.../exec" class="w-full px-3.5 py-2.5 rounded-xl bg-pearl border border-champagne-200 focus:border-sage-500 focus:ring-2 focus:ring-sage-500/15 outline-none text-sm">
+                        <p class="text-[11px] text-gray-400 mt-1">Tempel URL Web App (berakhiran <code class="bg-champagne-50 px-1 rounded text-ink">/exec</code>) dengan akses "Siapa saja".</p>
+                    </div>
+
+                    <label class="flex items-center justify-between p-3 rounded-xl bg-pearl border border-champagne-100 cursor-pointer">
+                        <div>
+                            <div class="text-sm font-medium text-ink">Sinkronisasi Otomatis ke Sheets</div>
+                            <div class="text-xs text-gray-500">Kirim otomatis ke Google Sheets saat menambah barang baru</div>
+                        </div>
+                        <input type="checkbox" id="autoSyncToggle" class="w-5 h-5 accent-rosewood-700 rounded cursor-pointer">
+                    </label>
+
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 pt-1">
+                        <button type="button" onclick="pullFromGoogleSheets()" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-sage-50 hover:bg-sage-100 text-sage-700 border border-sage-200 text-xs font-semibold transition-all active:scale-95">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"/></svg>
+                            <span>Tarik Data dari Sheets</span>
+                        </button>
+                        <button type="button" onclick="syncAllToGoogleSheets()" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl bg-champagne-50 hover:bg-champagne-100 text-champagne-600 border border-champagne-200 text-xs font-semibold transition-all active:scale-95">
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-8l-4-4m0 0L8 8m4-4v12"/></svg>
+                            <span>Kirim / Sinkron ke Sheets</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- c. Reset Template Contoh -->
+                <div class="pt-4 border-t border-champagne-100 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                    <div>
+                        <div class="text-xs font-semibold text-ink">Template Daftar Awal</div>
+                        <div class="text-[11px] text-gray-500">Muat ulang contoh item realistis untuk 8 kategori</div>
+                    </div>
+                    <button type="button" onclick="openResetModal()" class="px-3.5 py-2 rounded-xl bg-red-50 hover:bg-red-100 text-red-700 border border-red-200 text-xs font-semibold transition-colors whitespace-nowrap">
+                        Reset Template Contoh
+                    </button>
+                </div>
+
+                <div class="pt-3 flex items-center justify-end gap-3 border-t border-champagne-100">
+                    <button type="button" onclick="closeSettingsModal()" class="px-5 py-2.5 rounded-xl text-sm font-medium text-gray-600 hover:bg-champagne-50 transition-colors">Batal</button>
+                    <button type="submit" class="px-6 py-2.5 rounded-xl bg-rosewood-700 hover:bg-rosewood-800 text-white text-sm font-semibold shadow-md transition-all active:scale-95">Simpan Pengaturan</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- MODAL KONFIRMASI KUSTOM (PENGGANTI alert/confirm BAWAAN) -->
+    <div id="confirmModal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-ink/50 backdrop-blur-sm">
+        <div class="bg-white rounded-2xl w-full max-w-sm shadow-2xl border border-champagne-100 overflow-hidden animate-modal p-6 text-center">
+            <div class="w-12 h-12 rounded-full bg-rosewood-50 border border-rosewood-100 text-rosewood-700 flex items-center justify-center mx-auto mb-4">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+            </div>
+            <h3 id="confirmTitle" class="font-serif text-xl font-semibold text-ink mb-2">Konfirmasi</h3>
+            <p id="confirmMessage" class="text-sm text-gray-500 mb-6 leading-relaxed">Apakah Anda yakin ingin melanjutkan?</p>
+            <div class="flex items-center justify-center gap-3">
+                <button onclick="closeConfirmModal()" class="flex-1 px-4 py-2.5 rounded-xl border border-champagne-200 text-sm font-medium text-gray-600 hover:bg-champagne-50 transition-colors">Batal</button>
+                <button id="confirmActionBtn" class="flex-1 px-4 py-2.5 rounded-xl bg-rosewood-700 hover:bg-rosewood-800 text-white text-sm font-semibold shadow-sm transition-colors">Ya, Lanjutkan</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- NOTIFIKASI TOAST ELEGAN DI KANAN BAWAH -->
+    <div id="toast" class="fixed bottom-6 right-6 z-50 hidden items-center gap-3 px-5 py-3.5 rounded-2xl bg-ink text-pearl text-sm font-medium shadow-2xl border border-champagne-500/30 max-w-[90vw] sm:max-w-sm animate-toast">
+        <span class="w-6 h-6 rounded-full bg-sage-500/20 text-sage-200 flex items-center justify-center shrink-0">
+            <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 13l4 4L19 7"/></svg>
+        </span>
+        <span id="toastMessage" class="leading-snug">Berhasil disimpan</span>
+    </div>
+
+    <script>
+        /**
+         * =========================================================================
+         * APLIKASI DAFTAR SESERAHAN PERNIKAHAN — MODERN LUXURY EDITORIAL
+         * Fitur: LocalStorage Auto-Save, 8 Kategori Wajib, Link Shopee,
+         *        Circular Progress SVG, Salin WA, Cetak, & Google Sheets Sync
+         * =========================================================================
+         */
+
+        const STORAGE_KEY_ITEMS = 'seserahan_editorial_items_v3';
+        const STORAGE_KEY_SETTINGS = 'seserahan_editorial_settings_v3';
+
+        // 8 Kategori Wajib (Persis sesuai daftar & emoji)
+        const CATEGORIES = [
+            { id: 'ibadah', name: 'Alat ibadah', icon: '🕌' },
+            { id: 'makeup', name: 'Make Up', icon: '💄' },
+            { id: 'skincare', name: 'Skincare & Bodycare', icon: '💅' },
+            { id: 'toileters', name: 'Toileters', icon: '🧖‍♀️' },
+            { id: 'pakaian', name: 'Pakaian', icon: '👗' },
+            { id: 'pakaian_dalam', name: 'Pakaian Dalam', icon: '👙' },
+            { id: 'aksesoris', name: 'Aksesoris', icon: '🩰' },
+            { id: 'badcover', name: 'Badcover', icon: '🛌' }
+        ];
+
+        const STATUS_LABELS = {
+            pending: 'Belum Dibeli',
+            bought: 'Sudah Dibeli',
+            packed: 'Masuk Kotak'
+        };
+
+        // Data Contoh Awal Realistis (1-2 item per kategori dari ke-8 kategori)
+        const DEFAULT_ITEMS = [
+            { id: 'def_1', name: 'Mukena Sutra Armani & Sajadah Travel', category: 'ibadah', boxLabel: 'Kotak 1', estimated: 750000, actual: 695000, status: 'packed', shopeeLink: '', notes: 'Warna champagne ivory, bahan adem' },
+            { id: 'def_2', name: 'Al-Qur\'an Terjemahan & Tasbih Mutiara', category: 'ibadah', boxLabel: 'Kotak 1', estimated: 250000, actual: 230000, status: 'packed', shopeeLink: '', notes: 'Cover beludru dusty rose' },
+            { id: 'def_3', name: 'Cushion, Lip Matte & Blush On Set', category: 'makeup', boxLabel: 'Kotak 2', estimated: 950000, actual: 890000, status: 'bought', shopeeLink: '', notes: 'Shade natural warm' },
+            { id: 'def_4', name: 'Eyeshadow Palette & Setting Spray', category: 'makeup', boxLabel: 'Kotak 2', estimated: 450000, actual: 0, status: 'pending', shopeeLink: '', notes: 'Nuansa soft glam' },
+            { id: 'def_5', name: 'Paket Skincare Harian (Serum & Moisturizer)', category: 'skincare', boxLabel: 'Kotak 3', estimated: 850000, actual: 815000, status: 'bought', shopeeLink: '', notes: 'Rangkaian brightening' },
+            { id: 'def_6', name: 'Body Lotion & Parfum Eau de Parfum', category: 'skincare', boxLabel: 'Kotak 3', estimated: 650000, actual: 0, status: 'pending', shopeeLink: '', notes: 'Aroma floral musk lembut' },
+            { id: 'def_7', name: 'Handuk Couple Bordir Inisial', category: 'toileters', boxLabel: 'Kotak 4', estimated: 400000, actual: 380000, status: 'packed', shopeeLink: '', notes: 'Katun combed warna cream & taupe' },
+            { id: 'def_8', name: 'Body Wash, Hair Mask & Sabun Aromaterapi', category: 'toileters', boxLabel: 'Kotak 4', estimated: 300000, actual: 0, status: 'pending', shopeeLink: '', notes: 'Wangi mawar & vanilla' },
+            { id: 'def_9', name: 'Kain Kebaya Brokat & Selendang', category: 'pakaian', boxLabel: 'Kotak 5', estimated: 1200000, actual: 1150000, status: 'bought', shopeeLink: '', notes: 'Warna rosewood / mauve' },
+            { id: 'def_10', name: 'Piyama Satin Silk Premium', category: 'pakaian', boxLabel: 'Kotak 5', estimated: 350000, actual: 0, status: 'pending', shopeeLink: '', notes: 'Ukuran M, warna pearl' },
+            { id: 'def_11', name: 'Set Lingerie & Pakaian Dalam Lace', category: 'pakaian_dalam', boxLabel: 'Kotak 6', estimated: 600000, actual: 0, status: 'pending', shopeeLink: '', notes: 'Bahan lembut & nyaman' },
+            { id: 'def_12', name: 'Tas Pesta & Sepatu Heels Nude', category: 'aksesoris', boxLabel: 'Kotak 7', estimated: 1400000, actual: 1320000, status: 'bought', shopeeLink: '', notes: 'Ukuran sepatu 38, hak 5cm' },
+            { id: 'def_13', name: 'Jam Tangan Wanita Rose Gold', category: 'aksesoris', boxLabel: 'Kotak 7', estimated: 950000, actual: 0, status: 'pending', shopeeLink: '', notes: 'Strap rantai tipis elegan' },
+            { id: 'def_14', name: 'Set Bedcover & Sprei Tencel King Size', category: 'badcover', boxLabel: 'Kotak 8', estimated: 1100000, actual: 0, status: 'pending', shopeeLink: '', notes: 'Warna warm ivory polos' }
+        ];
+
+        // State Aplikasi
+        let items = [];
+        let settings = {
+            coupleNames: 'Daftar Seserahan Pernikahan Kami',
+            weddingDate: '',
+            sheetsUrl: '',
+            autoSync: true
+        };
+        let activeCategory = 'all';
+        let activeStatusFilter = 'all';
+        let collapsedCategories = new Set();
+        let confirmCallback = null;
+        let toastTimeout = null;
+
+        /**
+         * Utilitas Format & Keamanan Teks
+         */
+        function formatRupiah(amount) {
+            const num = Number(amount) || 0;
+            return 'Rp ' + num.toLocaleString('id-ID');
+        }
+
+        function escapeHTML(str) {
+            return String(str || '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function normalizeUrl(url) {
+            const trimmed = (url || '').trim();
+            if (!trimmed) return '';
+            if (/^https?:\/\//i.test(trimmed)) return trimmed;
+            return 'https://' + trimmed;
+        }
+
+        function normalizeCategory(raw) {
+            if (!raw) return CATEGORIES[0].id;
+            const lower = String(raw).toLowerCase().trim();
+            const exact = CATEGORIES.find(c =>
+                c.id === lower ||
+                c.name.toLowerCase() === lower ||
+                `${c.icon} ${c.name}`.toLowerCase() === lower
+            );
+            if (exact) return exact.id;
+            const partial = CATEGORIES.find(c => lower.includes(c.name.toLowerCase()) || lower.includes(c.id));
+            return partial ? partial.id : CATEGORIES[0].id;
+        }
+
+        function normalizeStatus(raw) {
+            const lower = String(raw || '').toLowerCase().trim();
+            if (lower === 'packed' || lower.includes('kotak')) return 'packed';
+            if (lower === 'bought' || lower.includes('sudah')) return 'bought';
+            return 'pending';
+        }
+
+        /**
+         * Penyimpanan Lokal (LocalStorage)
+         */
+        function loadData() {
+            try {
+                const savedItems = localStorage.getItem(STORAGE_KEY_ITEMS);
+                if (savedItems) {
+                    const parsed = JSON.parse(savedItems);
+                    if (Array.isArray(parsed)) {
+                        items = parsed.map(i => ({
+                            ...i,
+                            category: normalizeCategory(i.category),
+                            status: normalizeStatus(i.status),
+                            estimated: Number(i.estimated) || 0,
+                            actual: Number(i.actual) || 0
+                        }));
+                    } else {
+                        items = JSON.parse(JSON.stringify(DEFAULT_ITEMS));
+                    }
+                } else {
+                    items = JSON.parse(JSON.stringify(DEFAULT_ITEMS));
+                    persistItems();
+                }
+
+                const savedSettings = localStorage.getItem(STORAGE_KEY_SETTINGS);
+                if (savedSettings) {
+                    const parsedSettings = JSON.parse(savedSettings);
+                    settings = { ...settings, ...parsedSettings };
+                }
+            } catch (err) {
+                console.error('Gagal memuat data lokal:', err);
+                items = JSON.parse(JSON.stringify(DEFAULT_ITEMS));
+            }
+        }
+
+        function persistItems() {
+            try {
+                localStorage.setItem(STORAGE_KEY_ITEMS, JSON.stringify(items));
+            } catch (err) {
+                console.error('Gagal menyimpan item:', err);
+            }
+        }
+
+        function persistSettings() {
+            try {
+                localStorage.setItem(STORAGE_KEY_SETTINGS, JSON.stringify(settings));
+            } catch (err) {
+                console.error('Gagal menyimpan pengaturan:', err);
+            }
+        }
+
+        /**
+         * Indikator Status Penyimpanan / Google Sheets
+         */
+        function updateSyncBadge(mode, customText = '') {
+            const dot = document.getElementById('syncStatusDot');
+            const text = document.getElementById('syncStatusText');
+            const indicator = document.getElementById('sheetsConnIndicator');
+            if (!dot || !text) return;
+
+            dot.className = 'w-2 h-2 rounded-full';
+
+            if (mode === 'syncing') {
+                dot.classList.add('bg-amber-300', 'animate-pulse');
+                text.textContent = customText || 'Menyinkronkan Sheets...';
+            } else if (mode === 'connected') {
+                dot.classList.add('bg-emerald-400');
+                text.textContent = customText || 'Terhubung ke Google Sheets';
+                if (indicator) {
+                    indicator.textContent = 'Terhubung';
+                    indicator.className = 'text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-sage-100 text-sage-700';
+                }
+            } else if (mode === 'error') {
+                dot.classList.add('bg-red-400');
+                text.textContent = customText || 'Gagal Sinkron Sheets';
+            } else {
+                dot.classList.add('bg-champagne-400');
+                text.textContent = customText || 'Tersimpan Lokal';
+                if (indicator) {
+                    indicator.textContent = 'Belum Terhubung';
+                    indicator.className = 'text-[11px] font-semibold px-2.5 py-0.5 rounded-full bg-stone-100 text-stone-500';
+                }
+            }
+        }
+
+        /**
+         * Render Info Pernikahan & Countdown
+         */
+        function renderSettings() {
+            const namesEl = document.getElementById('coupleNamesDisplay');
+            const dateTextEl = document.getElementById('weddingDateText');
+            const countdownEl = document.getElementById('countdownBadge');
+
+            namesEl.textContent = settings.coupleNames || 'Daftar Seserahan Pernikahan Kami';
+
+            if (settings.weddingDate) {
+                const dateObj = new Date(settings.weddingDate + 'T00:00:00');
+                if (!isNaN(dateObj.getTime())) {
+                    const formattedDate = dateObj.toLocaleDateString('id-ID', {
+                        weekday: 'long',
+                        day: 'numeric',
+                        month: 'long',
+                        year: 'numeric'
+                    });
+                    dateTextEl.textContent = formattedDate;
+
+                    const today = new Date();
+                    today.setHours(0, 0, 0, 0);
+                    const diffDays = Math.ceil((dateObj - today) / (1000 * 60 * 60 * 24));
+
+                    countdownEl.classList.remove('hidden');
+                    if (diffDays > 0) {
+                        countdownEl.textContent = `H-${diffDays} Menuju Hari Bahagia`;
+                    } else if (diffDays === 0) {
+                        countdownEl.textContent = 'Hari Bahagia Tiba!';
+                    } else {
+                        countdownEl.textContent = `Berlalu ${Math.abs(diffDays)} hari`;
+                    }
+                }
+            } else {
+                dateTextEl.textContent = 'Klik untuk atur tanggal acara';
+                countdownEl.classList.add('hidden');
+            }
+
+            if (settings.sheetsUrl && settings.sheetsUrl.trim()) {
+                updateSyncBadge('connected');
+            } else {
+                updateSyncBadge('local');
+            }
+        }
+
+        /**
+         * Mengisi Pilihan Dropdown 8 Kategori di Modal Barang
+         */
+        function populateCategorySelect() {
+            const select = document.getElementById('itemCategory');
+            if (!select) return;
+            select.innerHTML = CATEGORIES.map(cat =>
+                `<option value="${cat.id}">${cat.icon} ${cat.name}</option>`
+            ).join('');
+        }
+
+        /**
+         * Filter Status & Kategori
+         */
+        function setStatusFilter(status) {
+            activeStatusFilter = status;
+            renderStatusFilterPills();
+            renderItems();
+        }
+
+        function setCategoryFilter(catId) {
+            activeCategory = catId;
+            renderItems();
+        }
+
+        function renderStatusFilterPills() {
+            const buttons = document.querySelectorAll('#statusFilterGroup .status-pill');
+            buttons.forEach(btn => {
+                const isActive = btn.dataset.status === activeStatusFilter;
+                if (isActive) {
+                    btn.className = 'status-pill px-3.5 py-2 rounded-xl text-xs font-semibold whitespace-nowrap transition-all bg-rosewood-700 text-white shadow-sm';
+                } else {
+                    btn.className = 'status-pill px-3.5 py-2 rounded-xl text-xs font-semibold whitespace-nowrap transition-all bg-pearl text-gray-600 hover:bg-champagne-50 border border-champagne-100';
+                }
+            });
+        }
+
+        function renderCategoryFilters() {
+            const container = document.getElementById('categoryFilterContainer');
+            if (!container) return;
+
+            const allActive = activeCategory === 'all';
+            let html = `
+                <button onclick="setCategoryFilter('all')" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
+                    allActive
+                        ? 'bg-ink text-pearl shadow-sm'
+                        : 'bg-pearl text-gray-600 hover:bg-champagne-50 border border-champagne-100'
+                }">
+                    <span>✨</span>
+                    <span>Semua</span>
+                    <span class="px-1.5 py-0.5 rounded-md text-[10px] ${allActive ? 'bg-white/20 text-white' : 'bg-champagne-100 text-ink'}">${items.length}</span>
+                </button>
+            `;
+
+            html += CATEGORIES.map(cat => {
+                const count = items.filter(i => i.category === cat.id).length;
+                const isActive = activeCategory === cat.id;
+                return `
+                    <button onclick="setCategoryFilter('${cat.id}')" class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl text-xs font-semibold whitespace-nowrap transition-all ${
+                        isActive
+                            ? 'bg-rosewood-700 text-white shadow-sm'
+                            : 'bg-pearl text-gray-600 hover:bg-champagne-50 border border-champagne-100'
+                    }">
+                        <span>${cat.icon}</span>
+                        <span>${cat.name}</span>
+                        <span class="px-1.5 py-0.5 rounded-md text-[10px] ${isActive ? 'bg-white/20 text-white' : 'bg-champagne-100 text-ink'}">${count}</span>
+                    </button>
+                `;
+            }).join('');
+
+            container.innerHTML = html;
+        }
+
+        /**
+         * Memperbarui Dashboard Progres SVG, Anggaran, dan Ringkasan
+         */
+        function updateDashboard() {
+            const total = items.length;
+            const pendingCount = items.filter(i => i.status === 'pending').length;
+            const boughtCount = items.filter(i => i.status === 'bought').length;
+            const packedCount = items.filter(i => i.status === 'packed').length;
+            const readyCount = boughtCount + packedCount;
+            const percent = total > 0 ? Math.round((readyCount / total) * 100) : 0;
+
+            // Update Circular Progress Ring SVG (r = 42 -> keliling = 263.89)
+            const circumference = 2 * Math.PI * 42;
+            const offset = circumference - (percent / 100) * circumference;
+            const ring = document.getElementById('progressRingCircle');
+            if (ring) {
+                ring.style.strokeDasharray = circumference.toFixed(2);
+                ring.style.strokeDashoffset = offset.toFixed(2);
+            }
+
+            document.getElementById('progressPercent').textContent = `${percent}%`;
+            document.getElementById('statPending').textContent = pendingCount;
+            document.getElementById('statBought').textContent = boughtCount;
+            document.getElementById('statPacked').textContent = packedCount;
+
+            // Hitung Estimasi & Aktual
+            const totalEstimated = items.reduce((sum, i) => sum + (Number(i.estimated) || 0), 0);
+            const totalActual = items.reduce((sum, i) => {
+                if (Number(i.actual) > 0) return sum + Number(i.actual);
+                if (i.status === 'bought' || i.status === 'packed') return sum + (Number(i.estimated) || 0);
+                return sum;
+            }, 0);
+
+            document.getElementById('totalSpent').textContent = formatRupiah(totalActual);
+            document.getElementById('totalEstimated').textContent = formatRupiah(totalEstimated);
+
+            const budgetPct = totalEstimated > 0 ? Math.round((totalActual / totalEstimated) * 100) : 0;
+            const barWidth = Math.min(budgetPct, 100);
+            document.getElementById('budgetProgressBar').style.width = `${barWidth}%`;
+            document.getElementById('budgetPercentText').textContent = `${budgetPct}%`;
+
+            const diff = totalEstimated - totalActual;
+            const diffEl = document.getElementById('budgetDiffText');
+            if (diff >= 0) {
+                diffEl.textContent = `Sisa / Hemat ${formatRupiah(diff)}`;
+                diffEl.className = 'font-medium text-sage-600';
+            } else {
+                diffEl.textContent = `Melebihi ${formatRupiah(Math.abs(diff))}`;
+                diffEl.className = 'font-medium text-rosewood-600';
+            }
+
+            // Ringkasan Kategori & Kotak
+            const filledCats = new Set(items.map(i => i.category)).size;
+            document.getElementById('totalItemsCount').textContent = total;
+            document.getElementById('summaryPackedCount').textContent = packedCount;
+            document.getElementById('filledCategoriesCount').textContent = filledCats;
+        }
+
+        /**
+         * Merender Grid Kartu Item Seserahan
+         * - Tab "Semua": Dikelompokkan rapi per 8 kategori dengan header, progres, subtotal, + Tambah & collapse
+         * - Tab Kategori Spesifik: Grid kartu langsung yang bersih
+         */
+        function renderItems() {
+            updateDashboard();
+            renderCategoryFilters();
+
+            const query = (document.getElementById('searchInput').value || '').toLowerCase().trim();
+            const filtered = items.filter(item => {
+                const matchCat = activeCategory === 'all' || item.category === activeCategory;
+                const matchStatus = activeStatusFilter === 'all' || item.status === activeStatusFilter;
+                const matchQuery = !query ||
+                    (item.name || '').toLowerCase().includes(query) ||
+                    (item.notes || '').toLowerCase().includes(query) ||
+                    (item.boxLabel || '').toLowerCase().includes(query);
+                return matchCat && matchStatus && matchQuery;
+            });
+
+            const grid = document.getElementById('itemsGrid');
+            const emptyState = document.getElementById('emptyState');
+
+            if (filtered.length === 0) {
+                grid.innerHTML = '';
+                emptyState.classList.remove('hidden');
+                return;
+            }
+
+            emptyState.classList.add('hidden');
+
+            // Tampilan Terkelompok Per Kategori saat filter "Semua" aktif
+            if (activeCategory === 'all') {
+                const sectionsHTML = CATEGORIES.map(cat => {
+                    const catItems = filtered.filter(i => i.category === cat.id);
+                    if (catItems.length === 0) return '';
+
+                    const isCollapsed = collapsedCategories.has(cat.id);
+                    const readyCount = catItems.filter(i => i.status === 'bought' || i.status === 'packed').length;
+                    const catEst = catItems.reduce((sum, i) => sum + (Number(i.estimated) || 0), 0);
+                    const catActual = catItems.reduce((sum, i) => {
+                        if (Number(i.actual) > 0) return sum + Number(i.actual);
+                        if (i.status === 'bought' || i.status === 'packed') return sum + (Number(i.estimated) || 0);
+                        return sum;
+                    }, 0);
+
+                    const allReady = readyCount === catItems.length;
+                    const progressBadgeClass = allReady
+                        ? 'bg-sage-100 text-sage-700 border-sage-200'
+                        : 'bg-champagne-50 text-champagne-600 border-champagne-200';
+
+                    return `
+                        <div class="space-y-3.5">
+                            <!-- Header Kelompok Kategori -->
+                            <div class="glass-card rounded-2xl px-4 py-3.5 sm:px-5 shadow-sm border border-champagne-200/80 flex flex-wrap items-center justify-between gap-3">
+                                <div class="flex items-center gap-3 min-w-0 cursor-pointer select-none" onclick="toggleCategoryCollapse('${cat.id}')">
+                                    <div class="w-10 h-10 rounded-xl bg-pearl border border-champagne-100 flex items-center justify-center text-lg shrink-0 shadow-xs">
+                                        ${cat.icon}
+                                    </div>
+                                    <div class="min-w-0">
+                                        <div class="flex flex-wrap items-center gap-2">
+                                            <h2 class="font-serif text-lg sm:text-xl font-semibold text-rosewood-800 truncate">${cat.name}</h2>
+                                            <span class="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold border ${progressBadgeClass}">
+                                                ${readyCount}/${catItems.length} Siap
+                                            </span>
+                                        </div>
+                                        <div class="flex flex-wrap items-center gap-x-3 gap-y-0.5 text-xs text-gray-500 mt-0.5">
+                                            <span>Estimasi: <strong class="text-ink font-semibold">${formatRupiah(catEst)}</strong></span>
+                                            ${catActual > 0 ? `<span class="text-sage-700">Aktual: <strong class="font-semibold">${formatRupiah(catActual)}</strong></span>` : ''}
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="no-print flex items-center gap-2 ml-auto">
+                                    <button onclick="openItemModal(null, '${cat.id}')" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-rosewood-50 hover:bg-rosewood-100 text-rosewood-700 border border-rosewood-200/70 text-xs font-semibold transition-all active:scale-95">
+                                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4" d="M12 4v16m8-8H4"/></svg>
+                                        <span>Tambah</span>
+                                    </button>
+                                    <button onclick="toggleCategoryCollapse('${cat.id}')" class="p-2 rounded-xl bg-pearl hover:bg-champagne-50 text-gray-500 hover:text-ink border border-champagne-100 transition-all" title="${isCollapsed ? 'Buka kategori' : 'Lipat kategori'}">
+                                        <svg class="w-4 h-4 transition-transform duration-200 ${isCollapsed ? '-rotate-90' : 'rotate-0'}" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Grid Kartu Item dalam Kategori Ini -->
+                            <div class="${isCollapsed ? 'hidden' : 'grid'} grid-cols-1 md:grid-cols-2 gap-4">
+                                ${catItems.map(item => buildItemCardHTML(item)).join('')}
+                            </div>
+                        </div>
+                    `;
+                }).join('');
+
+                grid.innerHTML = sectionsHTML;
+            } else {
+                // Tampilan Langsung & Bersih saat memilih 1 kategori spesifik
+                grid.innerHTML = `
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                        ${filtered.map(item => buildItemCardHTML(item)).join('')}
+                    </div>
+                `;
+            }
+        }
+
+        /**
+         * Melipat atau membuka kelompok kategori di tab "Semua"
+         */
+        function toggleCategoryCollapse(catId) {
+            if (collapsedCategories.has(catId)) {
+                collapsedCategories.delete(catId);
+            } else {
+                collapsedCategories.add(catId);
+            }
+            renderItems();
+        }
+
+        /**
+         * Membuat markup HTML untuk satu Kartu Item Seserahan bergaya Editorial
+         */
+        function buildItemCardHTML(item) {
+            const catObj = CATEGORIES.find(c => c.id === item.category) || CATEGORIES[0];
+
+            // Warna strip samping & tombol status berdasarkan tahap
+            let stripClass = 'bg-stone-300';
+            let statusBtnClass = 'bg-stone-50 hover:bg-stone-100 text-stone-600 border-stone-200';
+            let statusIcon = '○';
+
+            if (item.status === 'bought') {
+                stripClass = 'bg-champagne-500';
+                statusBtnClass = 'bg-champagne-50 hover:bg-champagne-100 text-champagne-600 border-champagne-200';
+                statusIcon = '✓';
+            } else if (item.status === 'packed') {
+                stripClass = 'bg-sage-500';
+                statusBtnClass = 'bg-sage-50 hover:bg-sage-100 text-sage-700 border-sage-200';
+                statusIcon = '🎁';
+            }
+
+            // Harga Estimasi & Aktual
+            let priceHTML = '';
+            if (Number(item.actual) > 0) {
+                priceHTML = `
+                    <div class="text-right shrink-0">
+                        <div class="font-semibold text-sm text-sage-700">${formatRupiah(item.actual)}</div>
+                        ${Number(item.estimated) > 0 ? `<div class="text-[11px] text-gray-400 line-through">${formatRupiah(item.estimated)}</div>` : ''}
+                    </div>
+                `;
+            } else if (Number(item.estimated) > 0) {
+                priceHTML = `
+                    <div class="text-right shrink-0">
+                        <div class="font-semibold text-sm text-ink">${formatRupiah(item.estimated)}</div>
+                        <div class="text-[10px] uppercase tracking-wider text-gray-400">Estimasi</div>
+                    </div>
+                `;
+            }
+
+            // Tombol Link Shopee (Buka jika ada link, Cari jika kosong)
+            const cleanLink = normalizeUrl(item.shopeeLink);
+            let shopeeBtn = '';
+            if (cleanLink) {
+                shopeeBtn = `
+                    <a href="${escapeHTML(cleanLink)}" target="_blank" rel="noopener noreferrer" class="no-print inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-[#EE4D2D] hover:bg-[#d73f21] text-white text-xs font-semibold shadow-xs transition-all active:scale-95">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"/></svg>
+                        <span>Buka Shopee</span>
+                    </a>
+                `;
+            } else {
+                const searchUrl = `https://shopee.co.id/search?keyword=${encodeURIComponent(item.name || '')}`;
+                shopeeBtn = `
+                    <a href="${searchUrl}" target="_blank" rel="noopener noreferrer" class="no-print inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-orange-50 hover:bg-orange-100 text-[#EE4D2D] border border-orange-200/80 text-xs font-semibold transition-all active:scale-95">
+                        <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+                        <span>Cari di Shopee</span>
+                    </a>
+                `;
+            }
+
+            return `
+                <article class="item-card glass-card rounded-2xl shadow-editorial hover:shadow-editorial-hover transition-all duration-200 overflow-hidden flex animate-card">
+                    <!-- Strip Indikator Status Samping -->
+                    <div class="w-1.5 shrink-0 ${stripClass}"></div>
+
+                    <div class="p-4 sm:p-5 flex-1 flex flex-col justify-between gap-3.5 min-w-0">
+                        <!-- Baris Atas: Badge Kategori, Label Kotak & Harga -->
+                        <div class="flex items-start justify-between gap-3">
+                            <div class="flex flex-wrap items-center gap-1.5">
+                                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-pearl border border-champagne-100 text-[11px] font-semibold text-rosewood-700">
+                                    <span>${catObj.icon}</span>
+                                    <span>${catObj.name}</span>
+                                </span>
+                                ${item.boxLabel ? `<span class="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-champagne-50 border border-champagne-200/70 text-[11px] font-medium text-champagne-600">📦 ${escapeHTML(item.boxLabel)}</span>` : ''}
+                            </div>
+                            ${priceHTML}
+                        </div>
+
+                        <!-- Baris Tengah: Nama Barang & Catatan -->
+                        <div>
+                            <h3 class="font-serif text-lg font-semibold text-ink leading-snug ${item.status === 'packed' ? 'line-through text-gray-400' : ''}">
+                                ${escapeHTML(item.name)}
+                            </h3>
+                            ${item.notes ? `<p class="text-xs text-gray-500 mt-1.5 leading-relaxed break-words">${escapeHTML(item.notes)}</p>` : ''}
+                        </div>
+
+                        <!-- Baris Bawah: Tombol Status Interaktif, Shopee & Edit/Hapus -->
+                        <div class="pt-3 border-t border-champagne-100/80 flex flex-wrap items-center justify-between gap-2">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <button onclick="cycleStatus('${item.id}')" class="status-btn inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl text-xs font-semibold border transition-all ${statusBtnClass}" title="Klik untuk ganti status">
+                                    <span>${statusIcon}</span>
+                                    <span>${STATUS_LABELS[item.status]}</span>
+                                </button>
+                                ${shopeeBtn}
+                            </div>
+
+                            <div class="no-print flex items-center gap-1">
+                                <button onclick="openItemModal('${item.id}')" class="p-2 rounded-xl text-gray-400 hover:text-rosewood-700 hover:bg-rosewood-50 transition-colors" title="Edit Barang">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
+                                </button>
+                                <button onclick="requestDeleteItem('${item.id}')" class="p-2 rounded-xl text-gray-400 hover:text-red-600 hover:bg-red-50 transition-colors" title="Hapus Barang">
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.9" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"/></svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </article>
+            `;
+        }
+
+        /**
+         * Berpindah status secara berurutan: pending -> bought -> packed -> pending
+         */
+        function cycleStatus(id) {
+            const item = items.find(i => String(i.id) === String(id));
+            if (!item) return;
+
+            const order = ['pending', 'bought', 'packed'];
+            item.status = order[(order.indexOf(item.status) + 1) % order.length];
+
+            persistItems();
+            renderItems();
+            showToast(`"${item.name}" → ${STATUS_LABELS[item.status]}`);
+        }
+
+        /**
+         * Modal Tambah / Edit Barang
+         */
+        function openItemModal(editId = null, preselectedCategory = null) {
+            const modal = document.getElementById('itemModal');
+            const title = document.getElementById('itemModalTitle');
+            const form = document.getElementById('itemForm');
+            form.reset();
+
+            if (editId) {
+                const item = items.find(i => String(i.id) === String(editId));
+                if (!item) return;
+                title.textContent = 'Edit Barang Seserahan';
+                document.getElementById('itemId').value = item.id;
+                document.getElementById('itemName').value = item.name;
+                document.getElementById('itemCategory').value = item.category;
+                document.getElementById('itemStatus').value = item.status;
+                document.getElementById('itemBox').value = item.boxLabel || '';
+                document.getElementById('itemEstimated').value = item.estimated || '';
+                document.getElementById('itemActual').value = item.actual || '';
+                document.getElementById('itemShopeeLink').value = item.shopeeLink || '';
+                document.getElementById('itemNotes').value = item.notes || '';
+            } else {
+                title.textContent = 'Tambah Barang Seserahan';
+                document.getElementById('itemId').value = '';
+                document.getElementById('itemBox').value = '';
+                if (preselectedCategory) {
+                    document.getElementById('itemCategory').value = preselectedCategory;
+                } else if (activeCategory !== 'all') {
+                    document.getElementById('itemCategory').value = activeCategory;
+                }
+            }
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.getElementById('itemName').focus();
+        }
+
+        function closeItemModal() {
+            const modal = document.getElementById('itemModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        async function saveItem(event) {
+            event.preventDefault();
+            const id = document.getElementById('itemId').value;
+
+            const newItem = {
+                id: id || 'item_' + Date.now(),
+                name: document.getElementById('itemName').value.trim(),
+                category: document.getElementById('itemCategory').value,
+                status: document.getElementById('itemStatus').value,
+                boxLabel: document.getElementById('itemBox').value.trim(),
+                estimated: Number(document.getElementById('itemEstimated').value) || 0,
+                actual: Number(document.getElementById('itemActual').value) || 0,
+                shopeeLink: document.getElementById('itemShopeeLink').value.trim(),
+                notes: document.getElementById('itemNotes').value.trim()
+            };
+
+            if (!newItem.name) return;
+
+            if (id) {
+                const idx = items.findIndex(i => String(i.id) === String(id));
+                if (idx !== -1) items[idx] = newItem;
+                showToast('Perubahan barang tersimpan');
+            } else {
+                items.unshift(newItem);
+                showToast('Barang baru ditambahkan');
+                if (settings.sheetsUrl && settings.autoSync) {
+                    sendItemToGoogleSheets(newItem);
+                }
+            }
+
+            persistItems();
+            closeItemModal();
+            renderItems();
+        }
+
+        /**
+         * Hapus Item & Reset Template (Menggunakan Modal Konfirmasi Kustom)
+         */
+        function requestDeleteItem(id) {
+            const item = items.find(i => String(i.id) === String(id));
+            if (!item) return;
+
+            openConfirmModal(
+                'Hapus Barang?',
+                `Apakah Anda yakin ingin menghapus "${item.name}" dari daftar seserahan?`,
+                () => {
+                    items = items.filter(i => String(i.id) !== String(id));
+                    persistItems();
+                    renderItems();
+                    showToast('Barang berhasil dihapus');
+                }
+            );
+        }
+
+        function openResetModal() {
+            closeSettingsModal();
+            openConfirmModal(
+                'Reset ke Template Contoh?',
+                'Daftar saat ini akan diganti dengan contoh bawaan untuk 8 kategori seserahan. Lanjutkan?',
+                () => {
+                    items = JSON.parse(JSON.stringify(DEFAULT_ITEMS));
+                    activeCategory = 'all';
+                    activeStatusFilter = 'all';
+                    collapsedCategories.clear();
+                    persistItems();
+                    renderStatusFilterPills();
+                    renderItems();
+                    showToast('Template awal 8 kategori berhasil dimuat ulang');
+                }
+            );
+        }
+
+        function openConfirmModal(title, message, onConfirm) {
+            document.getElementById('confirmTitle').textContent = title;
+            document.getElementById('confirmMessage').textContent = message;
+            confirmCallback = onConfirm;
+
+            const modal = document.getElementById('confirmModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeConfirmModal() {
+            const modal = document.getElementById('confirmModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+            confirmCallback = null;
+        }
+
+        /**
+         * Modal Pengaturan & Integrasi Google Sheets
+         */
+        function openSettingsModal(focusTarget = null) {
+            document.getElementById('coupleNamesInput').value = settings.coupleNames || '';
+            document.getElementById('weddingDateInput').value = settings.weddingDate || '';
+            document.getElementById('sheetsUrlInput').value = settings.sheetsUrl || '';
+            document.getElementById('autoSyncToggle').checked = Boolean(settings.autoSync);
+
+            const modal = document.getElementById('settingsModal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+
+            if (focusTarget === 'title') {
+                const input = document.getElementById('coupleNamesInput');
+                input.focus();
+                input.select();
+            } else if (focusTarget === 'date') {
+                const dateInput = document.getElementById('weddingDateInput');
+                dateInput.focus();
+                try {
+                    if (typeof dateInput.showPicker === 'function') dateInput.showPicker();
+                } catch (_) {}
+            }
+        }
+
+        function closeSettingsModal() {
+            const modal = document.getElementById('settingsModal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        function saveSettings(event) {
+            event.preventDefault();
+            settings.coupleNames = document.getElementById('coupleNamesInput').value.trim() || 'Daftar Seserahan Pernikahan Kami';
+            settings.weddingDate = document.getElementById('weddingDateInput').value;
+            settings.sheetsUrl = document.getElementById('sheetsUrlInput').value.trim();
+            settings.autoSync = document.getElementById('autoSyncToggle').checked;
+
+            persistSettings();
+            renderSettings();
+            closeSettingsModal();
+            showToast('Pengaturan berhasil disimpan');
+        }
+
+        function getActiveSheetsUrl() {
+            const inputEl = document.getElementById('sheetsUrlInput');
+            const fromInput = inputEl ? inputEl.value.trim() : '';
+            return fromInput || (settings.sheetsUrl || '').trim();
+        }
+
+        async function sendItemToGoogleSheets(item) {
+            const url = getActiveSheetsUrl();
+            if (!url) return;
+
+            try {
+                updateSyncBadge('syncing', 'Mengirim ke Sheets...');
+                const catObj = CATEGORIES.find(c => c.id === item.category);
+                const payload = {
+                    id: item.id,
+                    name: item.name,
+                    category: catObj ? `${catObj.icon} ${catObj.name}` : item.category,
+                    estPrice: item.estimated,
+                    actualPrice: item.actual,
+                    status: STATUS_LABELS[item.status] || item.status,
+                    shopeeLink: item.shopeeLink || ''
+                };
+
+                await fetch(url, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                    body: JSON.stringify(payload)
+                });
+
+                updateSyncBadge('connected', 'Tersimpan di Sheets');
+                showToast(`"${item.name}" tersimpan ke Google Sheets!`);
+            } catch (err) {
+                console.error('Gagal kirim ke Google Sheets:', err);
+                updateSyncBadge('error', 'Gagal Kirim Sheets');
+                showToast('Tersimpan lokal, namun gagal sinkron ke Google Sheets');
+            }
+        }
+
+        async function pullFromGoogleSheets() {
+            const url = getActiveSheetsUrl();
+            if (!url) {
+                showToast('Masukkan URL Web App Google Sheets terlebih dahulu');
+                return;
+            }
+
+            try {
+                updateSyncBadge('syncing', 'Menarik data Sheets...');
+                const res = await fetch(url);
+                if (!res.ok) throw new Error(`HTTP ${res.status}`);
+                const data = await res.json();
+
+                if (!Array.isArray(data)) {
+                    throw new Error('Format respon bukan array JSON');
+                }
+
+                if (data.length === 0) {
+                    updateSyncBadge('connected');
+                    showToast('Google Sheets masih kosong');
+                    return;
+                }
+
+                const mapped = data
+                    .filter(row => row && (row.name || row['Nama Barang']))
+                    .map((row, idx) => ({
+                        id: String(row.id || row.ID || ('sheet_' + Date.now() + '_' + idx)),
+                        name: String(row.name || row['Nama Barang'] || '').trim(),
+                        category: normalizeCategory(row.category || row.Kategori),
+                        boxLabel: String(row.boxLabel || row.box || '').trim(),
+                        estimated: Number(row.estPrice ?? row.estimated ?? row['Estimasi Harga'] ?? 0) || 0,
+                        actual: Number(row.actualPrice ?? row.actual ?? row['Harga Aktual'] ?? 0) || 0,
+                        status: normalizeStatus(row.status || row.Status),
+                        shopeeLink: String(row.shopeeLink || row['Link Shopee'] || '').trim(),
+                        notes: String(row.notes || row.Catatan || '').trim()
+                    }));
+
+                if (mapped.length > 0) {
+                    settings.sheetsUrl = url;
+                    persistSettings();
+                    items = mapped;
+                    persistItems();
+                    renderSettings();
+                    renderItems();
+                    updateSyncBadge('connected', 'Tersinkron dari Sheets');
+                    showToast(`Berhasil menarik ${mapped.length} barang dari Google Sheets`);
+                } else {
+                    updateSyncBadge('connected');
+                    showToast('Tidak ada baris barang yang valid di Sheets');
+                }
+            } catch (err) {
+                console.error('Gagal menarik data Sheets:', err);
+                updateSyncBadge('error', 'Gagal Tarik Sheets');
+                showToast('Gagal mengambil data. Pastikan URL /exec & akses "Siapa saja"');
+            }
+        }
+
+        async function syncAllToGoogleSheets() {
+            const url = getActiveSheetsUrl();
+            if (!url) {
+                showToast('Masukkan URL Web App Google Sheets terlebih dahulu');
+                return;
+            }
+            if (items.length === 0) {
+                showToast('Daftar barang masih kosong');
+                return;
+            }
+
+            try {
+                settings.sheetsUrl = url;
+                persistSettings();
+                updateSyncBadge('syncing', `Mengirim ${items.length} barang...`);
+
+                for (const item of items) {
+                    const catObj = CATEGORIES.find(c => c.id === item.category);
+                    const payload = {
+                        id: item.id,
+                        name: item.name,
+                        category: catObj ? `${catObj.icon} ${catObj.name}` : item.category,
+                        estPrice: item.estimated,
+                        actualPrice: item.actual,
+                        status: STATUS_LABELS[item.status] || item.status,
+                        shopeeLink: item.shopeeLink || ''
+                    };
+                    await fetch(url, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                        body: JSON.stringify(payload)
+                    });
+                }
+
+                updateSyncBadge('connected', 'Semua Terkirim ke Sheets');
+                showToast(`${items.length} barang berhasil dikirim ke Google Sheets`);
+            } catch (err) {
+                console.error('Gagal sinkronisasi penuh:', err);
+                updateSyncBadge('error', 'Gagal Kirim Sheets');
+                showToast('Gagal mengirim ke Google Sheets. Cek URL Web App Anda');
+            }
+        }
+
+        /**
+         * Salin Daftar Rapi untuk WhatsApp (Dikelompokkan per Kategori + Link Shopee)
+         */
+        function copyToWhatsApp() {
+            const title = settings.coupleNames || 'Daftar Seserahan Pernikahan';
+            let text = `*💍 ${title.toUpperCase()}*\n`;
+            if (settings.weddingDate) {
+                text += `📅 Tanggal: ${settings.weddingDate}\n`;
+            }
+            text += `──────────────────────\n\n`;
+
+            CATEGORIES.forEach(cat => {
+                const catItems = items.filter(i => i.category === cat.id);
+                if (catItems.length === 0) return;
+
+                text += `*${cat.icon} ${cat.name}*\n`;
+                catItems.forEach((item, idx) => {
+                    const icon = item.status === 'packed' ? '🎁' : (item.status === 'bought' ? '✅' : '⬜');
+                    const price = Number(item.actual) > 0 ? formatRupiah(item.actual) : (Number(item.estimated) > 0 ? `Est. ${formatRupiah(item.estimated)}` : '');
+                    const boxText = item.boxLabel ? ` [${item.boxLabel}]` : '';
+                    text += `${idx + 1}. ${icon} ${item.name}${boxText}${price ? ` (${price})` : ''}\n`;
+                    const link = normalizeUrl(item.shopeeLink);
+                    if (link) {
+                        text += `   🛒 ${link}\n`;
+                    }
+                });
+                text += `\n`;
+            });
+
+            const totalEst = items.reduce((s, i) => s + (Number(i.estimated) || 0), 0);
+            const totalAct = items.reduce((s, i) => s + (Number(i.actual) > 0 ? Number(i.actual) : (i.status !== 'pending' ? (Number(i.estimated) || 0) : 0)), 0);
+            text += `──────────────────────\n`;
+            text += `💰 Total Estimasi: ${formatRupiah(totalEst)}\n`;
+            text += `💳 Total Aktual: ${formatRupiah(totalAct)}`;
+
+            // Gunakan textarea + document.execCommand('copy') agar aman di dalam iframe
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.select();
+            try {
+                document.execCommand('copy');
+                showToast('Daftar seserahan siap ditempel ke WhatsApp!');
+            } catch (err) {
+                if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(text)
+                        .then(() => showToast('Daftar seserahan siap ditempel ke WhatsApp!'))
+                        .catch(() => showToast('Gagal menyalin daftar'));
+                } else {
+                    showToast('Gagal menyalin daftar');
+                }
+            } finally {
+                document.body.removeChild(textarea);
+            }
+        }
+
+        /**
+         * Notifikasi Toast Elegan
+         */
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const msgEl = document.getElementById('toastMessage');
+            if (!toast || !msgEl) return;
+
+            msgEl.textContent = message;
+            toast.classList.remove('hidden');
+            toast.classList.add('flex');
+
+            if (toastTimeout) clearTimeout(toastTimeout);
+            toastTimeout = setTimeout(() => {
+                toast.classList.add('hidden');
+                toast.classList.remove('flex');
+            }, 3200);
+        }
+
+        /**
+         * Inisialisasi Aplikasi
+         */
+        function initApp() {
+            loadData();
+            populateCategorySelect();
+            renderSettings();
+            renderStatusFilterPills();
+            renderItems();
+
+            // Event tombol konfirmasi modal kustom
+            const confirmBtn = document.getElementById('confirmActionBtn');
+            if (confirmBtn) {
+                confirmBtn.addEventListener('click', () => {
+                    const action = confirmCallback;
+                    closeConfirmModal();
+                    if (typeof action === 'function') action();
+                });
+            }
+
+            // Tutup modal saat klik area gelap di luar kotak modal
+            ['itemModal', 'settingsModal', 'confirmModal'].forEach(modalId => {
+                const modalEl = document.getElementById(modalId);
+                if (!modalEl) return;
+                modalEl.addEventListener('click', (e) => {
+                    if (e.target === modalEl) {
+                        if (modalId === 'itemModal') closeItemModal();
+                        if (modalId === 'settingsModal') closeSettingsModal();
+                        if (modalId === 'confirmModal') closeConfirmModal();
+                    }
+                });
+            });
+
+            // Tutup modal dengan tombol Escape
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    closeItemModal();
+                    closeSettingsModal();
+                    closeConfirmModal();
+                }
+            });
+        }
+
+        if (document.readyState === 'loading') {
+            document.addEventListener('DOMContentLoaded', initApp);
+        } else {
+            initApp();
+        }
+    </script>
+</body>
+</html>
